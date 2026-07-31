@@ -1,0 +1,174 @@
+/* Basic Reset */
+
+@import url('https://fonts.googleapis.com/css?family=Roboto');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Roboto;
+}
+
+body {
+    background: hsl(235, 18%, 26%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+}
+
+.container {
+    background: white;
+    border-radius: 1rem;
+    display: flex;
+    overflow: hidden;
+    max-width: 800px;
+    flex-direction: row-reverse;
+}
+
+.content {
+    flex-direction: column;
+    justify-content: center;
+    margin: 1.5rem;
+    font-size: 16px;
+    color: hsl(235, 18%, 26%);
+    font-weight: 400;
+}
+
+h1 {
+    font-size: 50px;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+p {
+    margin-bottom: 1.5rem;
+}
+
+.preview-image {
+    margin: 1.5rem;
+    width: 50%;
+    border: none;
+}
+
+ul {
+    list-style-image: url('images/icon-list.svg');
+    list-style-type: circle;
+    list-style-position: inside;
+    margin-bottom: 1rem;
+}
+
+li {
+    padding-bottom: 0.5rem;
+}
+
+input {
+    width: 100%;
+    height: 50px;
+    border-radius: 1rem;
+    font-size: 16px;
+}
+
+#email {
+    padding: 1rem;
+    border: 1px solid hsl(0, 0%,58%);
+    margin-top: 0.5rem;
+}
+
+.email-info {
+    display: flex;
+}
+
+#email-label {
+    font-weight: 700;
+    font-size: 12px;
+    color: hsl(235, 18%, 26%);
+    padding: 0.5rem;
+}
+
+#email-error {
+    color: hsl(4, 100%, 67%);
+    font-size: 12px;
+    margin-left: auto;
+    font-weight: 700;
+    padding: 0.5rem;
+}
+
+#email-input {
+    font-weight: 700;
+}
+
+.btn {
+    background-color: hsl(235, 18%, 26%);
+    color: white;
+    border: none;
+    width: 100%;
+    height: 50px;
+    border-radius: 1rem;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#form-submit {
+    margin-top: 1.5rem;
+}
+
+.hidden {
+    display: none;
+}
+
+.success {
+    flex-direction: column;
+    max-width: 350px;
+    margin: 2rem; 
+}
+
+.success-image {
+    max-height: 50px;
+    margin-right: auto;
+    margin-bottom: 1rem;
+}
+
+.suc {
+    margin: 1.5rem;
+}
+
+
+/* Mobile design */
+
+@media (max-width: 430px) {
+
+    .container {
+        flex-direction: column;
+        border-radius: 0;
+        overflow: hidden;
+        max-width: 375px;
+    }
+
+    .success {
+        min-height: 844px;
+        justify-content: space-between;
+    }
+
+    .preview-image {
+        margin: 0;
+        width: 100%;
+    }
+
+
+
+}
+
+/* Tablet design */
+
+@media (min-width: 431px) and (max-width: 1023px) {
+
+    .container {
+        flex-direction: column;
+        min-width: 528px;
+    }
+}
+
+
